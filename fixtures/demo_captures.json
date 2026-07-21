@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "timestamp": 1721500000.0,
+    "filepath": "fixtures/frames/frame_001.jpg",
+    "app": "VS Code",
+    "title": "aurora/src/components/AuthProvider.tsx — Aurora",
+    "desktop": 1,
+    "ocr_text": "export function AuthProvider({ children }) {\n  const [user, setUser] = useState(null);\n  const [loading, setLoading] = useState(true);\n  useEffect(() => {",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 2,
+    "timestamp": 1721500210.1,
+    "filepath": "fixtures/frames/frame_002.jpg",
+    "app": "Safari",
+    "title": "React useContext re-renders — Stack Overflow",
+    "desktop": 3,
+    "ocr_text": "When you pass an object as context value, a new object is created every render. useMemo the value to prevent unnecessary re-renders. votes: 342 accepted",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 3,
+    "timestamp": 1721500385.9,
+    "filepath": "fixtures/frames/frame_003.jpg",
+    "app": "Terminal",
+    "title": "~/projects/aurora — zsh",
+    "desktop": 2,
+    "ocr_text": "$ npm run dev\n\n> aurora@0.4.2 dev\n> next dev\n\n  ▲ Next.js 14.2.3\n  - Local: http://localhost:3000\n  - Ready in 2.1s",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 4,
+    "timestamp": 1721500601.5,
+    "filepath": "fixtures/frames/frame_004.jpg",
+    "app": "Terminal",
+    "title": "~/projects/aurora — zsh",
+    "desktop": 2,
+    "ocr_text": "$ npm test -- --watch src/hooks/useAuth.test.ts\nFAIL src/hooks/useAuth.test.ts\n  ✕ should not re-render consumers on unrelated state changes (45ms)\n  Expected: 1, Received: 4",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 5,
+    "timestamp": 1721500755.0,
+    "filepath": "fixtures/frames/frame_005.jpg",
+    "app": "Terminal",
+    "title": "kiro chat — aurora auth debugging",
+    "desktop": 2,
+    "ocr_text": "$ kiro chat\n\nKiro CLI v0.3.1 — type /help for commands\n\n> My AuthProvider component is causing infinite re-renders...",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 6,
+    "timestamp": 1721500988.1,
+    "filepath": "fixtures/frames/frame_006.jpg",
+    "app": "Terminal",
+    "title": "~/projects/aurora — zsh",
+    "desktop": 2,
+    "ocr_text": "$ npm test -- --watch src/hooks/useAuth.test.ts\nPASS src/hooks/useAuth.test.ts\n  ✓ should not re-render consumers on unrelated state changes (12ms)\n  ✓ should deduplicate token refresh calls (8ms)\nTests: 2 passed",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 7,
+    "timestamp": 1721501055.7,
+    "filepath": "fixtures/frames/frame_007.jpg",
+    "app": "Slack",
+    "title": "#aurora-dev — Slack",
+    "desktop": 4,
+    "ocr_text": "Sam: hey, the auth redirect is working now on staging? Me: yeah just fixed a race condition in the token refresh. pushing PR shortly. Sam: 🎉 nice",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 8,
+    "timestamp": 1721501498.6,
+    "filepath": "fixtures/frames/frame_008.jpg",
+    "app": "VS Code",
+    "title": "aurora/src/db/schema.ts — Aurora",
+    "desktop": 1,
+    "ocr_text": "export const teams = pgTable('teams', {\n  id: uuid('id').primaryKey().defaultRandom(),\n  name: text('name').notNull(),\n  slug: text('slug').notNull().unique(),\n  plan: planEnum('plan').default('free'),",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 9,
+    "timestamp": 1721501580.1,
+    "filepath": "fixtures/frames/frame_009.jpg",
+    "app": "Safari",
+    "title": "Drizzle ORM - PostgreSQL schema",
+    "desktop": 3,
+    "ocr_text": "SQL Schema declaration — Define your schema in TypeScript. pgTable, pgEnum, uniqueIndex. Drizzle will automatically generate SQL migrations from your schema.",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 10,
+    "timestamp": 1721501740.8,
+    "filepath": "fixtures/frames/frame_010.jpg",
+    "app": "Notes",
+    "title": "Aurora DB Schema Notes",
+    "desktop": 4,
+    "ocr_text": "Team features:\n- users → many-to-many via team_members\n- roles: owner, admin, member\n- invites: email-based, token + expiry\n- billing: plan on team, stripe_customer_id",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 11,
+    "timestamp": 1721502298.3,
+    "filepath": "fixtures/frames/frame_011.jpg",
+    "app": "Terminal",
+    "title": "~/projects/aurora — zsh",
+    "desktop": 2,
+    "ocr_text": "$ npx drizzle-kit generate:pg\n3 schema changes detected\n  + create table team_members\n  + create table team_invites\n  + create enum team_role\nGenerated migration: 0003_add_teams.sql",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 12,
+    "timestamp": 1721502445.2,
+    "filepath": "fixtures/frames/frame_012.jpg",
+    "app": "Figma",
+    "title": "Aurora — Design System / Components",
+    "desktop": 4,
+    "ocr_text": "Button variants: primary, secondary, ghost, destructive. Sizes: sm, md, lg. States: default, hover, active, disabled. Border radius: 8px",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 13,
+    "timestamp": 1721502530.6,
+    "filepath": "fixtures/frames/frame_013.jpg",
+    "app": "Figma",
+    "title": "Aurora — Team Settings Page",
+    "desktop": 4,
+    "ocr_text": "Team Settings mockup: header with team name and avatar, members list with role badges, invite button (primary), pending invites section with resend/cancel actions",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 14,
+    "timestamp": 1721502778.8,
+    "filepath": "fixtures/frames/frame_014.jpg",
+    "app": "VS Code",
+    "title": "aurora/src/components/InviteTeamMemberDialog.tsx — Aurora",
+    "desktop": 1,
+    "ocr_text": "export function InviteTeamMemberDialog({ teamId, onSuccess }) {\n  const form = useForm({ resolver: zodResolver(inviteSchema) });\n  const { mutate } = useMutation({\n    mutationFn: (data) => api.post(`/teams/${teamId}/invites`, data),",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 15,
+    "timestamp": 1721503098.2,
+    "filepath": "fixtures/frames/frame_015.jpg",
+    "app": "VS Code",
+    "title": "aurora/src/components/InviteTeamMemberDialog.tsx — Aurora",
+    "desktop": 1,
+    "ocr_text": "<Dialog.Content>\n  <form onSubmit={form.handleSubmit(onSubmit)}>\n    <Input label=\"Email\" {...form.register('email')} />\n    <Select label=\"Role\" options={roleOptions} />\n    <Button type=\"submit\">Send Invite</Button>",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 16,
+    "timestamp": 1721503558.2,
+    "filepath": "fixtures/frames/frame_016.jpg",
+    "app": "VS Code",
+    "title": "aurora/src/emails/InviteEmail.tsx — Aurora",
+    "desktop": 1,
+    "ocr_text": "export function InviteEmail({ teamName, inviterName, inviteUrl }) {\n  return (\n    <Html>\n      <Body>\n        <Text>{inviterName} invited you to join {teamName} on Aurora</Text>\n        <Button href={inviteUrl}>Accept Invite</Button>",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 17,
+    "timestamp": 1721503875.6,
+    "filepath": "fixtures/frames/frame_017.jpg",
+    "app": "Safari",
+    "title": "localhost:3000/settings/team",
+    "desktop": 3,
+    "ocr_text": "Team Settings — Aurora Dev Team. Members (3): Alex Chen (owner), Sam Rivera (admin), Jordan Lee (member). Pending Invites (1): taylor@example.com — member — expires in 6 days",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "id": 18,
+    "timestamp": 1721504190.2,
+    "filepath": "fixtures/frames/frame_018.jpg",
+    "app": "Safari",
+    "title": "Pull requests · aurora-app/aurora · GitHub",
+    "desktop": 3,
+    "ocr_text": "#142 feat: add team invite flow with email notifications — opened 1 minute ago by alexchen. +418 -23. Checks pending. Labels: feature, teams",
+    "width": 2560,
+    "height": 1440
+  }
+]

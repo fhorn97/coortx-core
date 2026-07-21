@@ -1,0 +1,110 @@
+{
+  "id": "pkt_demo_001",
+  "title": "Aurora auth flow debugging",
+  "created_at": "2024-07-20T22:30:00.000Z",
+  "time_range": {
+    "start": 1721500000.0,
+    "end": 1721504670.6
+  },
+  "summary": "Debugged infinite re-render issue in AuthProvider caused by inline function definitions creating new references each render. Fixed with useCallback + useMemo on context value. Then resolved a token refresh race condition by implementing a singleton refresh promise pattern — multiple concurrent 401 responses now share a single refresh request. After fixing auth, designed and implemented the team/membership database schema using Drizzle ORM with PostgreSQL: teams, team_members (many-to-many with roles), and team_invites (token-based with expiration). Built the team invite UI flow including InviteTeamMemberDialog component with Radix UI Dialog and react-hook-form, plus email notifications via Resend. Pushed PR #142 with the full team invite feature.",
+  "windows": [
+    {
+      "app": "VS Code",
+      "title": "aurora/src/components/AuthProvider.tsx — Aurora",
+      "desktop": 1,
+      "first_seen": 1721500000.0,
+      "last_seen": 1721504510.8,
+      "focus_count": 5
+    },
+    {
+      "app": "VS Code",
+      "title": "aurora/src/hooks/useAuth.ts — Aurora",
+      "desktop": 1,
+      "first_seen": 1721500135.7,
+      "last_seen": 1721500135.7,
+      "focus_count": 1
+    },
+    {
+      "app": "VS Code",
+      "title": "aurora/src/lib/api.ts — Aurora",
+      "desktop": 1,
+      "first_seen": 1721501120.3,
+      "last_seen": 1721503718.9,
+      "focus_count": 3
+    },
+    {
+      "app": "VS Code",
+      "title": "aurora/src/db/schema.ts — Aurora",
+      "desktop": 1,
+      "first_seen": 1721501498.6,
+      "last_seen": 1721502210.5,
+      "focus_count": 3
+    },
+    {
+      "app": "VS Code",
+      "title": "aurora/src/components/InviteTeamMemberDialog.tsx — Aurora",
+      "desktop": 1,
+      "first_seen": 1721502778.8,
+      "last_seen": 1721503098.2,
+      "focus_count": 3
+    },
+    {
+      "app": "Figma",
+      "title": "Aurora — Team Settings Page",
+      "desktop": 4,
+      "first_seen": 1721502530.6,
+      "last_seen": 1721502530.6,
+      "focus_count": 1
+    },
+    {
+      "app": "Slack",
+      "title": "#aurora-dev — Slack",
+      "desktop": 4,
+      "first_seen": 1721501055.7,
+      "last_seen": 1721503330.7,
+      "focus_count": 3
+    }
+  ],
+  "captures": [
+    {"id": 1, "filepath": "fixtures/frames/frame_001.jpg", "timestamp": 1721500000.0},
+    {"id": 4, "filepath": "fixtures/frames/frame_004.jpg", "timestamp": 1721500601.5},
+    {"id": 6, "filepath": "fixtures/frames/frame_006.jpg", "timestamp": 1721500988.1},
+    {"id": 8, "filepath": "fixtures/frames/frame_008.jpg", "timestamp": 1721501498.6},
+    {"id": 11, "filepath": "fixtures/frames/frame_011.jpg", "timestamp": 1721502298.3},
+    {"id": 14, "filepath": "fixtures/frames/frame_014.jpg", "timestamp": 1721502778.8},
+    {"id": 17, "filepath": "fixtures/frames/frame_017.jpg", "timestamp": 1721503875.6},
+    {"id": 18, "filepath": "fixtures/frames/frame_018.jpg", "timestamp": 1721504190.2}
+  ],
+  "sessions": [
+    {
+      "session_id": "sess_demo_001",
+      "title": "Auth debugging — re-render fix and token refresh race condition",
+      "started_at": 1721500755.0,
+      "message_count": 8
+    },
+    {
+      "session_id": "sess_demo_002",
+      "title": "Database schema design — teams, members, and invites",
+      "started_at": 1721501895.7,
+      "message_count": 10
+    }
+  ],
+  "commands": [
+    {"command": "git status", "timestamp": 1721500072.3, "exit_code": 0},
+    {"command": "npm run dev", "timestamp": 1721500385.9, "exit_code": 0},
+    {"command": "npm test -- --watch src/hooks/useAuth.test.ts", "timestamp": 1721500601.5, "exit_code": 1},
+    {"command": "npm test -- --watch src/hooks/useAuth.test.ts", "timestamp": 1721500988.1, "exit_code": 0},
+    {"command": "git add src/lib/api.ts src/hooks/useAuth.ts", "timestamp": 1721501365.8, "exit_code": 0},
+    {"command": "git commit -m 'fix: resolve auth token refresh race condition'", "timestamp": 1721501420.2, "exit_code": 0},
+    {"command": "npx drizzle-kit generate:pg", "timestamp": 1721502298.3, "exit_code": 0},
+    {"command": "npx drizzle-kit push:pg", "timestamp": 1721502370.7, "exit_code": 0},
+    {"command": "npm install @radix-ui/react-dialog", "timestamp": 1721502860.1, "exit_code": 0},
+    {"command": "npm run lint", "timestamp": 1721503180.6, "exit_code": 0},
+    {"command": "npm test -- src/components/InviteTeamMemberDialog.test.tsx", "timestamp": 1721503255.3, "exit_code": 0},
+    {"command": "npm install resend", "timestamp": 1721503640.5, "exit_code": 0},
+    {"command": "git add -A && git commit -m 'feat: add team invite flow with email notifications'", "timestamp": 1721504038.4, "exit_code": 0},
+    {"command": "git push origin feat/team-invites", "timestamp": 1721504115.8, "exit_code": 0},
+    {"command": "npm run test:e2e", "timestamp": 1721504350.1, "exit_code": 0}
+  ],
+  "notes": "## Re-entry Context\n\n### What was accomplished\n- Fixed AuthProvider infinite re-render bug (useCallback + useMemo)\n- Implemented singleton token refresh to prevent race conditions\n- Designed and migrated team/membership DB schema (teams, team_members, team_invites tables)\n- Built InviteTeamMemberDialog component with form validation\n- Added email invite notifications via Resend\n- Pushed PR #142 for team invite feature\n\n### Current state\n- PR #142 is open, checks pending\n- Dev server running on localhost:3000\n- All tests passing (unit + e2e)\n\n### Next steps\n- Wait for PR review from Sam\n- Start on team billing/Stripe integration (will need subscriptions table)\n- Update the team settings page to show billing info\n- Consider adding invite rate limiting\n\n### Open questions\n- Should invite acceptance work if user signs up with a different email?\n- Do we need an audit log for team membership changes?\n- Stripe webhook handling — use a queue or process inline?"
+}
