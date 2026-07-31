@@ -1,6 +1,22 @@
 # Coortx Core
 
-Your computer is your working memory. Coortx makes it searchable.
+<p align="center">
+  <img src="assets/logo.png" alt="Coortx" width="480" />
+</p>
+
+<p align="center">
+  <strong>Your computer is your working memory. Coortx makes it searchable.</strong>
+</p>
+
+<p align="center">
+  <a href="https://coortx.ai">Website</a> ·
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#api">API</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
+
+---
 
 Coortx Core is a local-first context capture and memory engine for AI-native work. It records and indexes windows, screen frames, browser context, AI sessions, terminal activity, and other digital-work events.
 
