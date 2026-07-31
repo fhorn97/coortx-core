@@ -758,6 +758,7 @@ def extract_domain_from_title(window_title):
         'Asana': 'asana.com',
         'Linear': 'linear.app',
         'Zoom': 'zoom.us',
+        'Fireflies': 'fireflies.ai',
     }
     for pattern, domain in known_sites.items():
         if pattern.lower() in title.lower():
