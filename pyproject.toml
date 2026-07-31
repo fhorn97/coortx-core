@@ -1,0 +1,49 @@
+[project]
+name = "coortx-core"
+version = "0.1.0"
+description = "Local-first context capture and memory infrastructure for AI-native work"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+authors = [
+    { name = "Frazier Horn" }
+]
+keywords = ["memory", "context", "capture", "local-first", "rewind", "search"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: System :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://coortx.ai"
+Repository = "https://github.com/fhorn97/coortx-core"
+Issues = "https://github.com/fhorn97/coortx-core/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[project.scripts]
+coortx = "api.server:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["capture*", "storage*", "index*", "search*", "rewind*", "packets*", "api*", "coortx_core*"]

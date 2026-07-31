@@ -685,7 +685,7 @@ def extract_domain_from_title(window_title):
       'Personal — docs.google.com/spreadsheets/d/...' → 'docs.google.com'
       'Work — Amazon.com: Product Name' → 'amazon.com'
       'Personal — ChatGPT' → 'chatgpt.com'
-      'Personal — Fireflies AI ... - Google Gemini' → 'gemini.google.com'
+      'Personal — Meeting Notes - Google Gemini' → 'gemini.google.com'
       'Work — user/repo-name' → 'github.com'
       'Work — search query - Google Search' → 'google.com'
 
@@ -757,7 +757,7 @@ def extract_domain_from_title(window_title):
         'Trello': 'trello.com',
         'Asana': 'asana.com',
         'Linear': 'linear.app',
-        'Fireflies': 'fireflies.ai',
+        'Zoom': 'zoom.us',
     }
     for pattern, domain in known_sites.items():
         if pattern.lower() in title.lower():
